@@ -1,0 +1,72 @@
+/* Importar fuente moderna */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+    background-color: #f4f7f6; /* Gris suave para que resalten las tarjetas */
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+/* Títulos con el color solicitado */
+h1, h2 {
+    color: #141A3D !important;
+    font-weight: 700;
+}
+
+/* Tarjetas elegantes */
+.card {
+    border: none;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Estilo de la Tabla */
+.table thead {
+    background-color: #141A3D !important;
+    color: white !important;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(20, 26, 61, 0.05); /* Un sutil azul al pasar el mouse */
+}
+
+/* Inputs del formulario */
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    padding: 10px;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #141A3D;
+    box-shadow: 0 0 0 0.25 font-family rgba(20, 26, 61, 0.25);
+}
+
+/* Botón principal */
+.btn-index {
+    background-color: #141A3D !important;
+    color: white !important;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-index:hover {
+    background-color: #242d5e !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Etiquetas del formulario */
+.form-label {
+    color: #495057;
+    margin-bottom: 0.5rem;
+}
+
+footer {
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
